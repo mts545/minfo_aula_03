@@ -63,3 +63,29 @@
     background-color: grey;
     transition: 0.2s;
 }
+
+.container_nav {
+    background-color: rgb(19, 18, 18);
+    color: rgb(231, 225, 225);
+    padding: 20px 35px;
+}
+
+.container_nav_ul {
+    display: flex;
+}
+.container_nav_a {
+    color: rgb(231, 225, 225);
+    text-decoration: none;
+}
+
+.container_nav_ul li {
+    padding: 10px 15px;
+    list-style: none;
+    font-weight: bold;
+
+}
+
+.container_nav_a:hover {
+    color: yellowgreen;
+    transition: 0.2s;
+}
