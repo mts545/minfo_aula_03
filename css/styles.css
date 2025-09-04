@@ -76,6 +76,7 @@
 .container_nav_a {
     color: rgb(231, 225, 225);
     text-decoration: none;
+    transition: 0.2s;
 }
 
 .container_nav_ul li {
@@ -88,4 +89,9 @@
 .container_nav_a:hover {
     color: yellowgreen;
     transition: 0.2s;
+}
+
+.container {
+    width: 80%;
+    margin: 30px auto;
 }
