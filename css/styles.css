@@ -1,7 +1,7 @@
 * {
     margin: 0;
     padding: 0;
-    font-family: sans-serif;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 
 .container_header {
@@ -94,4 +94,84 @@
 .container {
     width: 80%;
     margin: 30px auto;
+}
+
+.container h2 {
+    font-size: 40px;
+}
+
+.container_produto_card {
+    display: flex; justify-content: space-between;
+}
+
+.container_produto_card h3 {
+    font-size: 30px;
+}
+
+.card {
+    width: 30%;
+    border: 1px solid grey;
+    border-radius: 7px;
+}
+
+.card img {
+    width: 100%;
+    border-top: 9px;
+}
+
+.card_body {
+    padding: 15px, 25px;
+}
+
+.card_body h3 {
+    font-size: 20px;
+    padding-bottom: 10px;
+    padding-top: 5px;
+    margin-left: 5px;
+}
+
+.card_body p {
+    padding-top: 10px;
+    margin-left: 5px;
+}
+
+.card_footer {
+    padding: 15px, 20px;
+    margin: 15px;
+    text-align: right;
+}
+
+.card_footer a {
+    background-color: rgb(99, 99, 99);
+    padding: 8px 12px;
+    margin-bottom: 15px;
+    color: white;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.card_footer a:hover {
+    transition: 0.2s;
+    box-shadow: 0 8px 30px rgb(58, 58, 58);
+}
+
+.card_body hr {
+    margin-left: 20px;
+    margin-right: 20px;
+    border: 1px solid grey;
+}
+
+.footer {
+    background-color:  #000000;
+    text-align: center;
+    color: #fff;
+    padding: 35px;
+ }
+
+.footer ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 10%;
 }
